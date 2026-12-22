@@ -1,10 +1,19 @@
-# Hi, I'm Sagnik Banerjee 👋
+<div align="center">
 
-**B.Tech in Electronics & Communication Engineering** | Python, AI and React projects
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00f5ff&height=200&section=header&text=SAGNIK%20BANERJEE&fontColor=ffffff&fontSize=46)
 
-I build practical applications, from LLM-powered tools to responsive websites.
+![typing](https://readme-typing-svg.demolab.com?font=Orbitron&size=22&color=00F5FF&center=true&vCenter=true&width=600&lines=AI+%7C+Networks+%7C+Web;Decoding+packets+with+C%2B%2B;Building+with+LLMs+and+React)
 
-## 🚀 Featured Projects
+</div>
+
+```yaml
+operator : Sagnik Banerjee
+core     : B.Tech, Electronics & Communication Engineering
+modules  : [Python, C++, TypeScript, JavaScript, React]
+status   : building
+```
+
+## 🛰️ Mission Log
 
 ### [AI Resume Screening System](https://github.com/Sagnik1315/ai-resume-screening-system)
 Reads PDF and DOCX resumes, compares them with a job description and produces a match score and screening report.
@@ -29,12 +38,12 @@ Captures packets travelling between two networks, opens them and analyzes their 
 ### More
 [Blog App](https://github.com/Sagnik1315/Blog_app) (`JavaScript`)
 
-## 🛠️ Skills
+## ⚡ Tech Arsenal
 `TypeScript` `JavaScript` `C++`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-## 📫 Contact
+## 📡 Open a Channel
 [LinkedIn](ADD-YOUR-LINKEDIN-URL) · [Email](mailto:ADD-YOUR-EMAIL)
