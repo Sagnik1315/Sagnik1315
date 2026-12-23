@@ -20,10 +20,10 @@ Reads PDF and DOCX resumes, compares them with a job description and produces a 
 
 `Python` `Groq LLM` `Pydantic`
 
-### [Varenya Estates](https://github.com/Sagnik1315/real_estat_2)
-A responsive real estate website with interactive property discovery and enquiry options.
+<!-- ### [Varenya Estates](https://github.com/Sagnik1315/real_estat_2)
+A responsive real estate website with interactive property discovery and enquiry options. -->
 
-`React`
+<!-- `React` -->
 
 ### [AI Image Generation](https://github.com/Sagnik1315/Ai_Image_genaration-)
 A web app that creates images from text prompts using AI model APIs.
