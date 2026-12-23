@@ -46,4 +46,4 @@ Captures packets travelling between two networks, opens them and analyzes their 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ## 📡 Open a Channel
-[LinkedIn](ADD-YOUR-LINKEDIN-URL) · [Email](mailto:ADD-YOUR-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/sagnikbanerjee1315/) · [Email](sagnikbanerjee12345@gmail.com)
